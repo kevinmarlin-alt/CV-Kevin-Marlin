@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+@font-face {
+    font-family: "Raleway";
+    src: url("../fonts/Raleway-Regular.woff") format("woff");
+    font-style: normal;
+    font-weight: 400;
+}
+@font-face {
+    font-family: "Raleway";
+    src: url("../fonts/Raleway-Bold.woff") format("woff");
+    font-style: normal;
+    font-weight: 700;
+}
+@font-face {
+    font-family: "Raleway";
+    src: url("../fonts/Raleway-Italic.woff") format("woff");
+    font-style: italic;
+    font-weight: 400;
+}
+
+
+* {
+    box-sizing: border-box;
+    font-family: Raleway, sans-serif;
+    --main-color: #17abb3;
+    --hover-color: #e3e3e3;
+    --background-color-dark: #f5f5f5;
+    --background-color-light: #ffffff;
+    --txt-color: #333333;
+}
+
+h1, h2, h3, h4 {
+    font-family: Lato, sans-serif;
+}
+
+body {
+    width: 1160px;
+    margin: 0 auto;
+}
