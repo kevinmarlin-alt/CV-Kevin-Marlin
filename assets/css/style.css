@@ -109,6 +109,45 @@ address > div p {
     display: inline;
 }
 
+/* Main */
+
+main {
+    display: flex;
+    flex-direction: row;
+}
+
+h3 {
+    font-size: 1.5em;
+    color: var(--main-color);
+    padding-block-end: 0.4em;
+    margin-block-end: 0.8em;
+    border-bottom: 2px solid var(--background-color-dark);
+}
+
+
+.cv-infos {
+    flex: auto;
+    padding: 50px;
+}
+
+.cv-infos section:first-child p {
+    text-align: justify;
+    text-indent: 1.3em;
+}
+
+/* aside */
+
+aside {
+    padding: 50px;
+    background-color: rgb(235,239,240);
+}
+
+aside h3 {
+    width: 250px;
+}
+
+
+
 /* Footer */
 footer {
     display: flex;
