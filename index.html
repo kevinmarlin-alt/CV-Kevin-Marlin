@@ -3,17 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Kevin Marlin">
+    <meta name="description" content="CV en ligne de Kevin Marlin – développeur web & web mobile, autonome et polyvalent, maîtrisant HTML, CSS, Javascript et PHP ; découvrez mon parcours et contactez-moi.">
+    <meta name="robots" content="all">
     <link rel="icon" type="image/x-icon" href="./assets/icons/favicon.ico">
     <title>CV Kevin Marlin : Développeur Web et Web Mobile</title>
     <script src="https://kit.fontawesome.com/31da43c773.js" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="./assets/css/style.css">
 </head>
-<body>
+<body itemscope itemtype="https://schema.org/Person">
     <header>
         <div>
             <a href="./assets/images/kevin-marlin.png">
                 <img
                     src="./assets/images/kevin-marlin.png"
+                    itemprop="image"
                     alt="Photo de profil de Kevin Marlin"
                     height="600"
                     width="600"
@@ -21,23 +25,23 @@
             </a>
         </div>
         <div>
-            <h1>Prénom Nom</h1>
-            <h2>Développeur Web et Web Mobile</h2>
+            <h1 itemprop="name">Prénom Nom</h1>
+            <h2 itemprop="jobTitle">Développeur Web et Web Mobile</h2>
             <address>
                 <div>
                     <div>
                         <i class="fa-solid fa-envelope"></i>
-                        <p><a href="mailto:#">Mail</a></p>
+                        <p itemprop="email"><a href="mailto:#">Mail</a></p>
                     </div>
                     <div>
                         <i class="fa-solid fa-phone"></i>
-                        <p><a href="tel:#">Téléphone</a></p>
+                        <p itemprop="telephone"><a href="tel:#">Téléphone</a></p>
                     </div>
                 </div>
                 <div>
                     <div>
                         <i class="fa-solid fa-house"></i>
-                        <p><a href="#">Adresse</a></p>
+                        <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress"><a href="#">Adresse</a></p>
                     </div>
                     <div>
                         <i class="fa-solid fa-car"></i>
@@ -217,9 +221,9 @@
     </main>
     <footer>
         <div>
-            <a href="https://www.linkedin.com" target="_blank"><i class="fa-brands fa-linkedin fa-xl"></i></a>
-            <a href="https://github.com/kevinmarlin-alt" target="_blank"><i class="fa-brands fa-github fa-xl"></i></a>
-            <a href="https://www.instagram.com" target="_blank"><i class="fa-brands fa-square-instagram fa-xl"></i></a>
+            <a href="https://www.linkedin.com" itemprop="url" target="_blank"><i class="fa-brands fa-linkedin fa-xl"></i></a>
+            <a href="https://github.com/kevinmarlin-alt" itemprop="url" target="_blank"><i class="fa-brands fa-github fa-xl"></i></a>
+            <a href="https://www.instagram.com" itemprop="url" target="_blank"><i class="fa-brands fa-square-instagram fa-xl"></i></a>
         </div>
         <!-- Mettre à jour la date au moment de l'envoi du devoir -->
         <small>Mis à jour le : <time datetime="2026-01-21"></time>JJ/MM/AAAA</small>
