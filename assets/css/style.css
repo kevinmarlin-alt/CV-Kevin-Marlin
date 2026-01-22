@@ -140,6 +140,12 @@ article {
     margin-bottom: 20px;
 }
 
+article:hover {
+    border-left: 5px solid #17abb3;
+    background-color: #e3e3e3;
+    padding: 10px;
+}
+
 article > div {
     display: flex;
     justify-content: space-between;
