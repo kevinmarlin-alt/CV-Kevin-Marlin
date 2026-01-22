@@ -124,6 +124,28 @@ h3 {
     border-bottom: 2px solid var(--background-color-dark);
 }
 
+section {
+    margin-bottom: 25px;
+}
+
+article {
+    margin-bottom: 20px;
+}
+
+article > div {
+    display: flex;
+    justify-content: space-between;
+}
+
+article > div p {
+    color: #17abb3;
+}
+
+article > p {
+    font-style: italic;
+    font-size: 0.75em;
+}
+
 
 .cv-infos {
     flex: auto;
