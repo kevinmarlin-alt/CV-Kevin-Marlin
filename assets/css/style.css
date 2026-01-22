@@ -242,8 +242,8 @@ footer > div {
     margin-bottom: 15px;
 }
 
-footer > a {
-    flex-grow: 1;
+footer a:hover {
+    opacity: 0.7;
 }
 
 small {
