@@ -26,11 +26,6 @@
     font-family: Raleway, sans-serif;
     font-style: normal;
     font-weight: 400;
-    --main-color: #17abb3;
-    --hover-color: #e3e3e3;
-    --background-color-dark: #f5f5f5;
-    --background-color-light: #ffffff;
-    --txt-color: #333333;
 }
 
 
@@ -39,18 +34,18 @@ h1, h2, h3, h4 {
 }
 
 a {
-    color: var(--background-color-light);
+    color: #ffffff;
     text-decoration: none;
 }
 
 html {
-    background-color: var(--background-color-dark);
+    background-color: #f5f5f5;
 }
 
 body {
     width: 1160px;
     margin: 0 auto;
-    background-color: var(--background-color-light);
+    background-color: #ffffff;
 }
 
 /* Header */
@@ -58,8 +53,8 @@ body {
 header {
     display: flex;
     align-items: center;
-    color: var(--background-color-light);
-    background-color: var(--main-color);
+    color: #ffffff;
+    background-color: #17abb3;
     padding: 29px 0 25px;
 }
 
@@ -69,7 +64,7 @@ header > div:first-child {
 
 img {
     border-radius: 50%;
-    border: 5px solid var(--background-color-light);
+    border: 5px solid #ffffff;
     width: 150px;
     height: 150px;
     /* margin: 0 100px; */
@@ -126,10 +121,10 @@ main {
 
 h3 {
     font-size: 1.5em;
-    color: var(--main-color);
+    color: #17abb3;
     padding-block-end: 0.4em;
     margin-block-end: 0.8em;
-    border-bottom: 2px solid var(--background-color-dark);
+    border-bottom: 2px solid #e3e3e3;
 }
 
 section {
@@ -219,7 +214,7 @@ aside li {
 }
 
 li span {
-    color: var(--txt-color);
+    color: #333333;
     font-size: 0.68em;
     margin-top: 5em;
 }
@@ -231,8 +226,8 @@ footer {
     display: flex;
     flex-direction: column;
     align-items:  center;
-    background-color: var(--main-color);
-    color: var(--background-color-dark);
+    background-color: #17abb3;
+    color: #f5f5f5;
     padding: 24px 0 10px;
 }
 
