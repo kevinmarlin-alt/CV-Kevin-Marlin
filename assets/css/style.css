@@ -192,7 +192,8 @@ aside section > div {
     margin-bottom: 10px;
 }
 
-aside section div p:first-child {
+aside section div p:first-child,
+aside strong {
     font-weight: 700;
 
 }
